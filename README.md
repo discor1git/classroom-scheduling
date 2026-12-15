@@ -1,6 +1,6 @@
 # Classroom Scheduling (COUNT / ROOMS / ENROLLMENTS)
 
-**Team members:** <FULL NAME 1>, <FULL NAME 2>, <FULL NAME 3 if any>
+**Team members:** Ilay Sformes, Lior ben adiva.
 
 C++17 program solving three related problems for a list of courses:
 max number of courses in one room (greedy), minimum number of rooms
